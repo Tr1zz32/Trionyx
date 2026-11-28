@@ -1,0 +1,3 @@
+[submodule "linux_kernel"]
+	path = linux_kernel
+	url = https://github.com/Tr1zz32/linux-adapted-4-trionyx.git
